@@ -123,3 +123,4 @@ Yes. Save the worksheet, then copy cell contents into a `.sage` file and run it 
 SageMath is developed and distributed by the SageMath project and its community contributors. Windows and WSL2 are trademarks of Microsoft Corporation. Python is a trademark of the Python Software Foundation. All other product names are the property of their respective owners.
 
 <!-- m:095fe05718 -->
+
